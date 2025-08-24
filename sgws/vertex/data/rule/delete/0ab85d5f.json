@@ -1,0 +1,21 @@
+{
+  "id": "0ab85d5f",
+  "conditions": [
+    {
+      "key": "state",
+      "compareType": "equals",
+      "value": "error"
+    },
+    {
+      "key": "progress",
+      "compareType": "bigger",
+      "value": "0.6"
+    }
+  ],
+  "alias": "持续3分钟硬盘错误 进度大于0.6",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "fitTime": "180",
+  "used": false
+}

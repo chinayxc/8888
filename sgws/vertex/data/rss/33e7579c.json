@@ -1,0 +1,36 @@
+{
+  "clientArr": [
+    "b8709780"
+  ],
+  "enable": false,
+  "scrapeFree": false,
+  "scrapeHr": false,
+  "autoReseed": false,
+  "onlyReseed": false,
+  "maxSleepTime": "600",
+  "skipSameTorrent": false,
+  "pushTorrentFile": false,
+  "cron": "* * * * *",
+  "addCountPerHour": "600",
+  "pushNotify": false,
+  "acceptRules": [
+    "81cfe020"
+  ],
+  "rejectRules": [],
+  "reseedClients": [],
+  "rssUrls": [
+    "填入自己的RSS"
+  ],
+  "alias": "08.不可说（勾选保种区切换不可说专用下载器/VIP全R）",
+  "clientSortBy": "uploadSpeed",
+  "uploadLimit": "95",
+  "downloadLimit": "0",
+  "category": "SD",
+  "id": "33e7579c",
+  "sameServerClients": [],
+  "maxClientUploadSpeedUnit": "MiB",
+  "maxClientUploadSpeed": "",
+  "maxClientDownloadSpeed": "",
+  "maxClientDownloadSpeedUnit": "MiB",
+  "uploadLimitUnit": "MiB"
+}

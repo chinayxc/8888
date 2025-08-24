@@ -1,0 +1,25 @@
+{
+  "id": "ec33866e",
+  "conditions": [
+    {
+      "key": "category",
+      "compareType": "equals",
+      "value": "SD"
+    },
+    {
+      "key": "progress",
+      "compareType": "equals",
+      "value": "1"
+    },
+    {
+      "key": "ratio3",
+      "compareType": "bigger",
+      "value": "4"
+    }
+  ],
+  "alias": "不可说 删种规则01 下载进度1 4倍分享率",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "used": true
+}

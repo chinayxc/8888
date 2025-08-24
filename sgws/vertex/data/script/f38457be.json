@@ -1,0 +1,7 @@
+{
+  "enable": true,
+  "cron": "*/5 * * * *",
+  "script": "async () => {\n  // ===============================================================\n  // 请在这里修改你的客户端ID，可以填多个，用逗号隔开\n  const clientIds = ['b8709780'];\n  // ===============================================================\n\n  const logger = require('../libs/logger');\n\n  for (const clientId of clientIds) {\n    const client = global.runningClient[clientId];\n\n    if (!client) {\n      logger.error(`客户端ID ${clientId} 不存在，请检查。`);\n      continue;\n    }\n\n    if (!client.status) {\n      logger.error(`客户端 ${client.alias} 当前状态为不可用。`);\n      continue;\n    }\n\n    if (!client.maindata || !client.maindata.torrents) {\n      logger.error(`客户端 ${client.alias} 没有可用的种子数据。`);\n      continue;\n    }\n\n    try {\n      logger.info(`客户端 ${client.alias} | 开始为所有 ${client.maindata.torrents.length} 个种子执行重新汇报...`);\n\n      // 遍历所有种子，没有任何过滤条件\n      for (const torrent of client.maindata.torrents) {\n        try {\n          // 对每个种子都执行重新汇报操作\n          await client.reannounceTorrent(torrent);\n          // 日志会由 reannounceTorrent 方法内部自己打印，这里无需重复\n        } catch (error) {\n          logger.error(`客户端 ${client.alias} | 重新汇报种子 ${torrent.name} 失败:`, error);\n        }\n      }\n\n      logger.info(`客户端 ${client.alias} | 所有种子重新汇报任务已提交。`);\n    } catch (error) {\n      logger.error(`客户端 ${client.alias} | 处理重新汇报任务时发生意外错误:`, error);\n    }\n  }\n}",
+  "alias": "5分钟汇报一次",
+  "id": "f38457be"
+}

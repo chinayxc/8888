@@ -1,0 +1,30 @@
+{
+  "id": "d6c44782",
+  "conditions": [
+    {
+      "key": "progress",
+      "compareType": "equals",
+      "value": "1"
+    },
+    {
+      "key": "completedTime",
+      "compareType": "bigger",
+      "value": "21600"
+    },
+    {
+      "key": "uploadSpeed",
+      "compareType": "smaller",
+      "value": "500*1024"
+    },
+    {
+      "key": "category",
+      "compareType": "equals",
+      "value": "SKY"
+    }
+  ],
+  "alias": "天空 种子进度等于1 完成时间大于6小时 上传速度小于500K",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "used": true
+}

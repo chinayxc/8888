@@ -1,0 +1,30 @@
+{
+  "clientArr": [
+    "b8709780"
+  ],
+  "enable": false,
+  "scrapeFree": false,
+  "scrapeHr": false,
+  "autoReseed": false,
+  "onlyReseed": false,
+  "maxSleepTime": 600,
+  "skipSameTorrent": true,
+  "pushTorrentFile": true,
+  "cron": "* * * * *",
+  "addCountPerHour": "600",
+  "pushNotify": false,
+  "acceptRules": [],
+  "rejectRules": [],
+  "reseedClients": [],
+  "rssUrls": [
+    "此处填写RSS"
+  ],
+  "alias": "79.HDClone",
+  "uploadLimit": "85",
+  "uploadLimitUnit": "MiB",
+  "downloadLimit": "0",
+  "category": "HDCLone",
+  "clientSortBy": "uploadSpeed",
+  "id": "8e5b1dbb",
+  "sameServerClients": []
+}

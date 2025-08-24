@@ -1,0 +1,16 @@
+{
+  "id": "bad6e686",
+  "conditions": [
+    {
+      "key": "freeSpace",
+      "compareType": "smaller",
+      "value": "10*1024*1024*1024"
+    }
+  ],
+  "alias": "10分钟空间不足",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "fitTime": "600",
+  "deleteNum": "3"
+}

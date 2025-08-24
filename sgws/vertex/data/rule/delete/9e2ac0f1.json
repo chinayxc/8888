@@ -1,0 +1,21 @@
+{
+  "id": "9e2ac0f1",
+  "conditions": [
+    {
+      "key": "freeSpace",
+      "compareType": "smaller",
+      "value": "5*1024*1024*1024"
+    },
+    {
+      "key": "state",
+      "compareType": "equals",
+      "value": "error"
+    }
+  ],
+  "alias": "空间满了种子全为错误",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "fitTime": "650",
+  "deleteNum": "999"
+}

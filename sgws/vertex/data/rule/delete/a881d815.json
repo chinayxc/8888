@@ -1,0 +1,26 @@
+{
+  "id": "a881d815",
+  "conditions": [
+    {
+      "key": "progress",
+      "compareType": "equals",
+      "value": "1"
+    },
+    {
+      "key": "uploadSpeed",
+      "compareType": "smaller",
+      "value": "500*1024"
+    },
+    {
+      "key": "category",
+      "compareType": "includeIn",
+      "value": "CAT,SD"
+    }
+  ],
+  "alias": "猫/不可说 删种规则01(上传小于500k进度慢种)",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}",
+  "fitTime": "0",
+  "used": true
+}

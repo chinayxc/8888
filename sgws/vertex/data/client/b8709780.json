@@ -1,0 +1,44 @@
+{
+  "id": "b8709780",
+  "alias": "0-Cloud|VPS|VDS",
+  "host": "",
+  "username": "sgws",
+  "password": "32xnNF@amkB0eV%M",
+  "port": "",
+  "enable": true,
+  "pushNotify": false,
+  "pushMonitor": false,
+  "spaceAlarm": false,
+  "firstLastPiecePrio": false,
+  "cron": "*/4 * * * * *",
+  "autoDeleteCron": "* * * * *",
+  "autoReannounce": true,
+  "autoDelete": true,
+  "deleteRules": [
+    "55bb06cf",
+    "10306d88",
+    "1ee7e199",
+    "62947ff1",
+    "1c93d24c",
+    "04f88ceb",
+    "7870ac33"
+  ],
+  "type": "qBittorrent",
+  "clientUrl": "http://127.0.0.1:18080",
+  "minFreeSpace": "5",
+  "minFreeSpaceUnit": "GiB",
+  "sameServerClients": [
+    "b8709780"
+  ],
+  "used": true,
+  "status": true,
+  "allTimeUpload": 16432,
+  "allTimeDownload": 11580,
+  "uploadSpeed": 0,
+  "downloadSpeed": 0,
+  "leechingCount": 0,
+  "seedingCount": 0,
+  "rejectDeleteRules": [
+    "9610ae6b"
+  ]
+}

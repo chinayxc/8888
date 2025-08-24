@@ -1,0 +1,33 @@
+{
+  "id": "9b931d3a",
+  "alias": "0-HZ|大盘天空专用",
+  "host": "",
+  "username": "sgws",
+  "password": "sgws6$dNm8iYrnU0aYlK",
+  "port": "",
+  "enable": false,
+  "pushNotify": false,
+  "pushMonitor": false,
+  "spaceAlarm": false,
+  "firstLastPiecePrio": true,
+  "cron": "*/4 * * * * *",
+  "autoDeleteCron": "* * * * *",
+  "autoReannounce": true,
+  "autoDelete": true,
+  "deleteRules": [
+    "d6c44782"
+  ],
+  "type": "qBittorrent",
+  "clientUrl": "http://127.0.0.1:18080",
+  "sameServerClients": [
+    "9b931d3a"
+  ],
+  "used": false,
+  "status": false,
+  "allTimeUpload": 16432,
+  "allTimeDownload": 11580,
+  "uploadSpeed": 0,
+  "downloadSpeed": 0,
+  "leechingCount": 0,
+  "seedingCount": 0
+}

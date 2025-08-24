@@ -1,0 +1,24 @@
+{
+  "id": "76f6e771",
+  "conditions": [
+    {
+      "key": "category",
+      "compareType": "equals",
+      "value": "SD"
+    },
+    {
+      "key": "progress",
+      "compareType": "equals",
+      "value": "1"
+    },
+    {
+      "key": "completedTime",
+      "compareType": "bigger",
+      "value": "86400"
+    }
+  ],
+  "alias": "不可说 删种规则02 下载进度1 保种大于一天",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}"
+}

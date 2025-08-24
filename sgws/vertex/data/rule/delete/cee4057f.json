@@ -1,0 +1,19 @@
+{
+  "id": "cee4057f",
+  "conditions": [
+    {
+      "key": "addedTime",
+      "compareType": "bigger",
+      "value": "900"
+    },
+    {
+      "key": "state",
+      "compareType": "equals",
+      "value": "stalledDL"
+    }
+  ],
+  "alias": "添加种子15分钟仍旧等待",
+  "type": "normal",
+  "priority": 0,
+  "code": "(maindata, torrent) => {\n  return false;\n}"
+}

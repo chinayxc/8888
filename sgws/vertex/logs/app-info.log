@@ -1,0 +1,246 @@
+[2025-05-30T23:41:54.022][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-05-30T23:41:54.032][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-05-30T23:41:54.049][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-05-30T23:41:54.122][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-05-30T23:41:54.140][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-05-30T23:41:54.141][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-05-30T23:42:00.030][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:42:00.997][INFO console] 24 (app/controller/User.js 12:14) 登录成功, IP: 103.117.103.75
+[2025-05-30T23:43:00.008][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:44:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:45:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:46:00.005][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:47:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:47:12.683][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-HZ|大盘天空专用 初始化完毕
+[2025-05-30T23:47:12.687][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-HZ|大盘天空专用 登录成功
+[2025-05-30T23:48:00.005][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:49:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:50:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:50:58.099][INFO console] 24 (app/common/Client.js 174:12) 销毁下载器实例 0-HZ|大盘天空专用
+[2025-05-30T23:51:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-30T23:52:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:41:49.690][INFO console] 26 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-05-31T08:41:49.699][INFO console] 26 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-05-31T08:41:49.731][INFO console] 26 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-05-31T08:41:49.795][INFO console] 26 (app/libs/redis.js 14:10) Redis connected!
+[2025-05-31T08:41:49.819][INFO console] 26 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-05-31T08:41:49.821][INFO console] 26 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-05-31T08:42:00.019][INFO console] 26 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:42:33.792][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-05-31T08:42:33.801][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-05-31T08:42:33.815][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-05-31T08:42:33.871][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-05-31T08:42:33.889][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-05-31T08:42:33.890][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-05-31T08:43:00.019][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:43:15.443][INFO console] 24 (app/controller/User.js 12:14) 登录成功, IP: 103.117.103.75
+[2025-05-31T08:44:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:44:31.235][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-05-31T08:44:31.245][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-05-31T08:44:31.261][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-05-31T08:44:31.327][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-05-31T08:44:31.345][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-05-31T08:44:31.346][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-05-31T08:44:51.767][INFO console] 24 (app/controller/User.js 12:14) 登录成功, IP: 103.117.103.75
+[2025-05-31T08:45:00.025][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:46:00.008][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-05-31T08:47:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:00:58.076][INFO console] 29 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-06-27T18:00:58.087][INFO console] 29 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-06-27T18:00:58.113][INFO console] 29 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-06-27T18:00:58.188][INFO console] 29 (app/libs/redis.js 14:10) Redis connected!
+[2025-06-27T18:00:58.216][INFO console] 29 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-06-27T18:00:58.218][INFO console] 29 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-06-27T18:01:00.039][INFO console] 29 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:01:44.506][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-06-27T18:01:44.516][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-06-27T18:01:44.530][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-06-27T18:01:44.590][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-06-27T18:01:44.607][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-06-27T18:01:44.610][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-06-27T18:02:00.050][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:03:54.133][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-06-27T18:03:54.145][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-06-27T18:03:54.174][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-06-27T18:03:54.265][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-06-27T18:03:54.287][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-06-27T18:03:54.289][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-06-27T18:04:00.042][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:04:22.934][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-06-27T18:04:22.944][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-06-27T18:04:22.962][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-06-27T18:04:23.023][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-06-27T18:04:23.040][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-06-27T18:04:23.042][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-06-27T18:05:00.060][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:06:00.006][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:07:00.009][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:08:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:09:00.010][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:10:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:11:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:12:00.006][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:12:50.615][INFO console] 24 (app/controller/User.js 12:14) 登录成功, IP: 103.117.103.75
+[2025-06-27T18:13:00.011][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:14:00.007][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:15:00.007][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:16:00.005][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:17:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:18:00.005][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:19:00.003][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:20:00.005][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:21:00.004][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-06-27T18:21:43.537][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-06-27T18:21:43.547][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-06-27T18:21:43.560][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-06-27T18:21:43.619][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-06-27T18:21:43.636][INFO console] 24 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-06-27T18:21:43.639][INFO console] 24 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-06-27T18:22:00.051][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:31:03.788][INFO console] 29 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-07-13T13:31:03.805][INFO console] 29 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-07-13T13:31:03.831][INFO console] 29 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-07-13T13:31:03.907][INFO console] 29 (app/libs/redis.js 14:10) Redis connected!
+[2025-07-13T13:31:20.116][INFO console] 24 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-07-13T13:31:20.127][INFO console] 24 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-07-13T13:31:20.142][INFO console] 24 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-07-13T13:31:20.206][INFO console] 24 (app/libs/redis.js 14:10) Redis connected!
+[2025-07-13T13:32:00.053][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:33:00.009][INFO console] 24 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:34:11.101][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-07-13T13:34:11.112][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-07-13T13:34:11.139][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-07-13T13:34:11.230][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-07-13T13:35:00.064][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:36:00.010][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:37:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:38:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:39:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:40:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:41:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:42:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:43:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:44:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:45:00.009][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:46:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:46:36.735][INFO console] 27 (app/controller/User.js 12:14) 登录成功, IP: 103.117.103.75
+[2025-07-13T13:47:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:48:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:49:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:50:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:51:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:52:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:53:00.008][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:54:00.008][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:55:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:56:00.010][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:57:00.013][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:58:00.011][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T13:59:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:00:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:01:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:02:00.009][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:03:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:04:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:05:00.008][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:06:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:07:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:08:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-07-13T14:09:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T13:56:23.712][INFO console] 26 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-08-24T13:56:23.723][INFO console] 26 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T13:56:23.776][INFO console] 26 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-08-24T13:56:23.851][INFO console] 26 (app/libs/redis.js 14:10) Redis connected!
+[2025-08-24T13:56:23.871][INFO console] 26 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T13:56:23.873][INFO console] 26 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T13:56:41.253][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-08-24T13:56:41.265][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T13:56:41.282][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-08-24T13:56:41.349][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-08-24T13:56:41.389][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T13:56:41.391][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T13:57:00.035][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T13:58:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T13:58:51.576][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-08-24T13:58:51.586][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T13:58:51.630][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-08-24T13:58:51.745][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-08-24T13:58:51.783][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T13:58:51.785][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T13:59:00.053][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T13:59:27.804][INFO console] 27 (app/controller/User.js 12:14) 登录成功, IP: 154.17.29.211
+[2025-08-24T14:00:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:01:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:01:06.579][INFO console] 27 (app/common/Client.js 174:12) 销毁下载器实例 0-Cloud|VPS|VDS
+[2025-08-24T14:01:06.592][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T14:01:06.595][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T14:02:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:03:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:04:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:05:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:06:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:07:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:08:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:09:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:10:00.008][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:10:00.010][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:10:00.011][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:11:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:12:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:13:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:14:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:15:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:15:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:15:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:16:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:16:28.009][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-08-24T14:16:28.019][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T14:16:28.066][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-08-24T14:16:28.220][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-08-24T14:16:28.255][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T14:16:28.257][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T14:16:28.258][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T14:17:00.076][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:18:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:19:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:20:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:20:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:20:00.008][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:21:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:22:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:23:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:24:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:25:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:25:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:25:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:26:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:27:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:28:00.004][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:29:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:30:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:30:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:30:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:31:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:32:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:32:02.469][INFO console] 27 (app/controller/User.js 12:14) 登录成功, IP: 154.17.29.211
+[2025-08-24T14:33:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:34:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:35:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:35:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:35:00.007][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:36:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:37:00.001][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:38:02.827][INFO console] 27 (app/common/Client.js 75:12) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 初始化完毕
+[2025-08-24T14:38:02.838][INFO console] 27 (app/common/Client.js 75:12) 下载器 0-Cloud|VPS|VDS 初始化完毕
+[2025-08-24T14:38:02.886][INFO console] 27 (vertex/app/app.js 165:12) HTTP 服务器启动, 监听端口:  3000
+[2025-08-24T14:38:03.016][INFO console] 27 (app/libs/redis.js 14:10) Redis connected!
+[2025-08-24T14:38:03.045][INFO console] 27 (app/common/Client.js 239:14) 下载器 04-时光PT盒子 wx:sgws6036 QQ2443191249 闲鱼 万般风情皆予我 登录成功
+[2025-08-24T14:38:03.047][INFO console] 27 (app/common/Client.js 239:14) 下载器 0-Cloud|VPS|VDS 登录成功
+[2025-08-24T14:39:00.083][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:40:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 28:14) 客户端 0-Cloud|VPS|VDS | 开始为所有 0 个种子执行重新汇报...
+[2025-08-24T14:40:00.003][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 41:14) 客户端 0-Cloud|VPS|VDS | 所有种子重新汇报任务已提交。
+[2025-08-24T14:40:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:40:35.661][INFO console] 27 (app/controller/User.js 12:14) 登录成功, IP: 154.17.29.211
+[2025-08-24T14:41:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:42:00.006][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
+[2025-08-24T14:43:00.005][INFO console] 27 (app/common/Script.js:11:71), <anonymous> 311:27) 没有种子
